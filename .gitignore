@@ -1,0 +1,45 @@
+# Build outputs
+out/
+bin/
+target/
+build/
+dist/
+
+# Compiled Java & package files
+*.class
+*.jar
+*.war
+*.ear
+*.ctxt
+hs_err_pid*
+replay_pid*
+.mtj.tmp/
+
+# IDE & Editor files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.metadata/
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# OS & System files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# Large media files (GitHub 100 MB limit)
+*.mp4
